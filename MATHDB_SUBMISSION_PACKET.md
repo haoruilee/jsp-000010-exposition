@@ -1,6 +1,6 @@
 # MathDB Submission Packet — JSP-000010 (`abc` Conjecture, MathDB #316096)
 
-> **Status:** Local draft staged for manual browser review & submission by `@haoruilee`.  
+> **Status:** Public release [`v1.0.0`](https://github.com/haoruilee/jsp-000010-exposition/releases/tag/v1.0.0) (`immutable: true`) is published; **no MathDB upload, receipt, PR, or issue has been submitted yet.** Complete `@haoruilee` editorial sign-off and confirm pilot activation before submitting manually in a browser.  
 > **Pilot Rollout Note:** Per `TheJustinSunPrize/awards` [`problems/mathdb-pilot.json`](https://github.com/TheJustinSunPrize/awards/blob/main/problems/mathdb-pilot.json), `rules_version: "mathdb"` currently records `rollout.status: "prepared"` (`effective_at: null`, `activation_evidence: null`). Formal automatic claims begin after activation is announced and the official MathDB account is configured. Check live status on MathDB before submitting.  
 > **Official Prize Team Contact:** **`thejustinsunprize@hejustinsun.com`** (official prize-team mail comes from **`@hejustinsun.com`**). Never post private identity evidence, email addresses, payment details, or seed phrases in public GitHub issues or MathDB pages.  
 > **Manual Gate:** `https://mathdb.com/p/316096/abc-conjecture` returned HTTP `403` (anti-bot gate) to automated fetches; `@haoruilee` must open and submit manually in a browser.

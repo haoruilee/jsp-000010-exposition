@@ -1,0 +1,58 @@
+Dual-License Notice for jsp-000010-exposition
+================================================
+
+1. Exposition Prose and Original Diagrams — CC BY 4.0
+------------------------------------------------------
+Except for quoted third-party code and excerpts noted in Section 2, all
+original exposition text, tables, structure, and Mermaid diagrams in this
+package (including EXPOSITION.md, SOURCES.md, and MATHDB_SUBMISSION_PACKET.md)
+are licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0):
+
+    https://creativecommons.org/licenses/by/4.0/
+    https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, provide a link to the
+license, and indicate if changes were made.
+
+2. Quoted Lean Code Excerpts — Apache License 2.0
+-------------------------------------------------
+Quoted Lean 4 definitions and theorem statements reproduced in EXPOSITION.md
+are sourced from Apache-2.0 licensed repositories and remain licensed under
+the Apache License, Version 2.0:
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Specifically:
+- `lean/ComparatorChallenges/ClassicalABC.lean` (blob
+  d8cb73a220546e9d30838755995eaf64360bcd83) from `openai/math`
+  (https://github.com/openai/math, commits
+  0a7d702ba75db81ba09de7600adeefcd637588c1 and
+  d8a83e95f2784780115951f4e26343f0de305676), which carries the header:
+  "Copyright 2025 The Formal Conjectures Authors. Licensed under the Apache
+  License, Version 2.0 ... This file was modified."
+  Repository license: Apache-2.0.
+- Statement comparison references `FormalConjectures/Wikipedia/ABC.lean`
+  from `google-deepmind/formal-conjectures`
+  (https://github.com/google-deepmind/formal-conjectures, commit
+  dafc97c41c5b3807281840878d096534769e7876).
+  Copyright 2025 The Formal Conjectures Authors. Apache-2.0.
+
+Third-party verification logs and bridge files hosted at
+https://math.mit.edu/~drew/ (Andrew Sutherland, MIT) and parallel proofs in
+`lsernau/abc-lean` (Copyright 2026 Anthropic PBC, Apache-2.0) are cited and
+linked rather than redistributed in bulk.
+
+3. AI Authorship and Assistance Disclosure
+------------------------------------------
+- The mathematical manuscripts and Lean proofs in `openai/math` were produced
+  by an unnamed internal OpenAI model (per `openai/math/README.md`).
+- Parallel proofs cited for context (`alpoge-anon-claude` / `lsernau/abc-lean`)
+  state that their Lean text and comments were written with Claude (Anthropic).
+- Independent verification pages published by Andrew Sutherland (MIT) note
+  that they were written and executed with Claude Code.
+- This exposition package was drafted with AI assistance from the fetched
+  primary public sources logged in SOURCES.md and is intended for human review
+  by @haoruilee before publication or submission. No claim of original
+  mathematical proof, Lean formalization, or priority is made.

@@ -55,7 +55,7 @@ Key contents:
 - **申报类别：** **科普与阐释 / Exposition（MathDB 试点 20% 份额）**——不涉及 Solution（50%）或 Lean（30%）优先权主张
 - **贡献者：** `@haoruilee`
 - **规则版本：** `mathdb`
-- **固定版本材料链接：** `[TO BE FILLED]`（不可变 GitHub Release 标签，提交哈希 `[TO BE FILLED]`，发布时间 `[TO BE FILLED]` UTC）
+- **固定版本材料链接：** `https://github.com/haoruilee/jsp-000010-exposition/blob/286c0e944ab591742985bd4863d8233a06c06ba5/EXPOSITION.md`（不可变 GitHub Release 标签 [`v1.0.0`](https://github.com/haoruilee/jsp-000010-exposition/releases/tag/v1.0.0)，`immutable: true`，提交哈希 `286c0e944ab591742985bd4863d8233a06c06ba5`，发布时间 `2026-12-25T01:34:00Z` UTC，SHA-256：`c547ecd95f970500d9d2fe9ccd62d4d66e3ff0d312c96c4d17a4e766afbd4f2a`）
 - **标题：** *abc 猜想（JSP-000010 / MathDB #316096）：与 Lean 形式化对齐的评委会级阐释*
 
 ### 供 MathDB 审稿人参考的内容摘要
@@ -81,7 +81,7 @@ Key contents:
 
 - [ ] Review `EXPOSITION.md`, `SOURCES.md`, and `LICENSE` thoroughly for accuracy and voice.
 - [ ] Confirm whether `TheJustinSunPrize/awards` MathDB pilot rollout status has moved beyond `prepared` to active.
-- [ ] Create a public GitHub repository, push the reviewed files, tag an immutable release (e.g. `v1.0.0`), and compute `sha256sum EXPOSITION.md`.
-- [ ] Fill all `[TO BE FILLED]` fields above with the exact URLs, tag, full 40-char commit SHA, UTC timestamp, and SHA-256 digest.
+- [x] Create a public GitHub repository, push the reviewed files, tag an immutable release (`v1.0.0`, `immutable: true`), and compute `sha256sum EXPOSITION.md`.
+- [x] Fill all release metadata fields above with the exact URLs, tag, full 40-char commit SHA, UTC timestamp, and SHA-256 digest.
 - [ ] Open `https://mathdb.com/p/316096/abc-conjecture` in a browser, confirm the live statement matches `JSP-000010`, and submit under the **Exposition** track.
 - [ ] Keep any private identity verification correspondence exclusively via **`thejustinsunprize@hejustinsun.com`** (official prize-team domain **`@hejustinsun.com`**); never post private details publicly.
